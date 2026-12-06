@@ -22,5 +22,5 @@ This project analyzes 4,960 small-business loans from a fictional Florida bank t
 4. Run `python3 capstone_joseph.py`
 5. The program saves four charts in the `charts` folder and the cleaned dataset in the `data` folder.
 
-## AI Disclosure: ChatGPT was used for pandas syntax, debugging and code examples.
+## AI Disclosure: ChatGPT was used for pandas syntax, debugging and chart and code examples.
 
